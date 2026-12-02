@@ -1,8 +1,8 @@
-/*Lab 1   : task 2
-//Name    : Hamza Khalid
-//Roll no : 05-SET-01
-//Date    : 26-11-2026
-//purpose : Class time table
+/*Lab 1 : task 2
+Name    : Hamza Khalid
+Roll no : 05-SET-01
+Date    : 26-11-2026
+purpose : Class time table
 */
 #include<iostream>
 using namespace std;
